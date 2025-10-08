@@ -11,5 +11,5 @@
     <color name="dark_green_frame">#FF2E7D32</color>
     <color name="bottom_nav_selected_background">#4CAF50</color>
     <color name="pastel_green_background">#E8F5E9</color>
-
+    <color name="grey">#808080</color>
 </resources>

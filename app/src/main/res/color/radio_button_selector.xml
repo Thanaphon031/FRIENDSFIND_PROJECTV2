@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- สีเมื่อปุ่มถูกเลือก (Checked) -->
+    <!-- ใช้สีเขียวเดียวกับปุ่มหรือส่วนอื่นๆ เพื่อความสม่ำเสมอ -->
+    <item android:state_checked="true" android:color="#4CAF50"/>
+
+    <!-- สีเมื่อปุ่มไม่ได้ถูกเลือก (Unchecked) -->
+    <!-- ใช้สีเทาที่เข้มพอจะมองเห็นบนพื้นหลังสีขาวได้ชัดเจน -->
+    <item android:state_checked="false" android:color="#757575"/>
+
+    <!-- สี Default (กรณีอื่นๆ) -->
+    <item android:color="#757575"/>
+
+</selector>
+    
